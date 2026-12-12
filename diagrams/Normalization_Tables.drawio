@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2026-06-05T13:20:00.000Z" agent="ChatGPT" version="26.0.0" type="device">
+  <diagram name="Normalization Tables">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;div style=&quot;font-size:22px&quot;&gt;&lt;b&gt;Normalization Notes&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;1NF:&lt;/b&gt; Atomic structure, not values. Each row can be uniquely identified.&lt;/div&gt;&lt;div&gt;&lt;b&gt;2NF:&lt;/b&gt; No partial dependencies.&lt;/div&gt;&lt;div&gt;&lt;b&gt;3NF:&lt;/b&gt; No transitive dependencies.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="50" y="30" width="650" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;div style=&quot;font-size:18px;color:#cc0000&quot;&gt;&lt;b&gt;Legend&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;&lt;b&gt;Underlined black&lt;/b&gt;&lt;/u&gt; = Primary Key&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#cc0000&quot;&gt;&lt;u&gt;Red underlined&lt;/u&gt;&lt;/font&gt; = Foreign Key&lt;/div&gt;&lt;div&gt;Red dashed arrows show FK references.&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;align=left;verticalAlign=top;spacing=10;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="760" y="45" width="300" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;div style=&quot;font-size:18px;color:#1f5fa8;&quot;&gt;&lt;b&gt;EVENT&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; color=&quot;#1f5fa8&quot;&gt;&lt;div&gt;&lt;u&gt;&lt;b&gt;Event ID&lt;/b&gt;&lt;/u&gt; &lt;font color=&quot;#555555&quot;&gt;PK&lt;/font&gt;&lt;/div&gt;&lt;div&gt;Event Date&lt;/div&gt;&lt;div&gt;Event Time&lt;/div&gt;&lt;div&gt;Event Location&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#cc0000&quot;&gt;&lt;u&gt;Event Manager SSN&lt;/u&gt;&lt;/font&gt; &lt;font color=&quot;#555555&quot;&gt;FK&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#cc0000&quot;&gt;&lt;u&gt;EventOrg SSN&lt;/u&gt;&lt;/font&gt; &lt;font color=&quot;#555555&quot;&gt;FK&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#cc0000&quot;&gt;&lt;u&gt;MainSponsor ID&lt;/u&gt;&lt;/font&gt; &lt;font color=&quot;#555555&quot;&gt;FK&lt;/font&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1f5fa8;strokeWidth=2;align=left;verticalAlign=top;spacing=10;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="50" y="165" width="250" height="227" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;div style=&quot;font-size:18px;color:#1f5fa8;&quot;&gt;&lt;b&gt;ARTIST&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; color=&quot;#1f5fa8&quot;&gt;&lt;div&gt;&lt;u&gt;&lt;b&gt;Artist Email&lt;/b&gt;&lt;/u&gt; &lt;font color=&quot;#555555&quot;&gt;PK&lt;/font&gt;&lt;/div&gt;&lt;div&gt;Artist Name&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#cc0000&quot;&gt;&lt;u&gt;Crew SSN&lt;/u&gt;&lt;/font&gt; &lt;font color=&quot;#555555&quot;&gt;FK&lt;/font&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1f5fa8;strokeWidth=2;align=left;verticalAlign=top;spacing=10;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="370" y="165" width="220" height="127" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;div style=&quot;font-size:18px;color:#1f5fa8;&quot;&gt;&lt;b&gt;EVENT_ARTIST&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; color=&quot;#1f5fa8&quot;&gt;&lt;div&gt;&lt;u&gt;&lt;b&gt;Event ID&lt;/b&gt;&lt;/u&gt; &lt;font color=&quot;#cc0000&quot;&gt;FK&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;&lt;b&gt;Artist Email&lt;/b&gt;&lt;/u&gt; &lt;font color=&quot;#cc0000&quot;&gt;FK&lt;/font&gt;&lt;/div&gt;&lt;div&gt;Artist Price&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1f5fa8;strokeWidth=2;align=left;verticalAlign=top;spacing=10;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="370" y="360" width="220" height="127" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="&lt;div style=&quot;font-size:18px;color:#1f5fa8;&quot;&gt;&lt;b&gt;ORGANIZER&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; color=&quot;#1f5fa8&quot;&gt;&lt;div&gt;&lt;u&gt;&lt;b&gt;EventOrg SSN&lt;/b&gt;&lt;/u&gt; &lt;font color=&quot;#555555&quot;&gt;PK&lt;/font&gt;&lt;/div&gt;&lt;div&gt;EventOrg Name&lt;/div&gt;&lt;div&gt;EventOrg DoB&lt;/div&gt;&lt;div&gt;EventOrg Phone #&lt;/div&gt;&lt;div&gt;EventOrg Gender&lt;/div&gt;&lt;div&gt;EventOrg Mail&lt;/div&gt;&lt;div&gt;EventOrg Address&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1f5fa8;strokeWidth=2;align=left;verticalAlign=top;spacing=10;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="50" y="440" width="285" height="227" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="&lt;div style=&quot;font-size:18px;color:#1f5fa8;&quot;&gt;&lt;b&gt;SPONSOR&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; color=&quot;#1f5fa8&quot;&gt;&lt;div&gt;&lt;u&gt;&lt;b&gt;MainSponsor ID&lt;/b&gt;&lt;/u&gt; &lt;font color=&quot;#555555&quot;&gt;PK&lt;/font&gt;&lt;/div&gt;&lt;div&gt;Sponsor Name&lt;/div&gt;&lt;div&gt;Sponsor Amount&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1f5fa8;strokeWidth=2;align=left;verticalAlign=top;spacing=10;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="700" y="165" width="240" height="127" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="&lt;div style=&quot;font-size:18px;color:#1f5fa8;&quot;&gt;&lt;b&gt;CREW&lt;/b&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; color=&quot;#1f5fa8&quot;&gt;&lt;div&gt;&lt;u&gt;&lt;b&gt;Crew SSN&lt;/b&gt;&lt;/u&gt; &lt;font color=&quot;#555555&quot;&gt;PK&lt;/font&gt;&lt;/div&gt;&lt;div&gt;Crew Name&lt;/div&gt;&lt;div&gt;Crew Role&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1f5fa8;strokeWidth=2;align=left;verticalAlign=top;spacing=10;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="700" y="360" width="240" height="127" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="&lt;div style=&quot;font-size:18px;color:#1f5fa8&quot;&gt;&lt;b&gt;Event&lt;/b&gt;&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="50" y="135" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="&lt;div style=&quot;font-size:18px;color:#1f5fa8&quot;&gt;&lt;b&gt;Artist&lt;/b&gt;&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="370" y="135" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="&lt;div style=&quot;font-size:18px;color:#1f5fa8&quot;&gt;&lt;b&gt;Event Artist&lt;/b&gt;&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="370" y="330" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="&lt;div style=&quot;font-size:18px;color:#1f5fa8&quot;&gt;&lt;b&gt;Organizer&lt;/b&gt;&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="50" y="410" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="&lt;div style=&quot;font-size:18px;color:#1f5fa8&quot;&gt;&lt;b&gt;Sponsor&lt;/b&gt;&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="700" y="135" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="&lt;div style=&quot;font-size:18px;color:#1f5fa8&quot;&gt;&lt;b&gt;Crew&lt;/b&gt;&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="700" y="330" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="EventOrg SSN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;dashed=1;strokeColor=#cc0000;strokeWidth=2;fontColor=#cc0000;" edge="1" parent="1" source="4" target="7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="MainSponsor ID" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;dashed=1;strokeColor=#cc0000;strokeWidth=2;fontColor=#cc0000;" edge="1" parent="1" source="4" target="8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="Event ID" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;dashed=1;strokeColor=#cc0000;strokeWidth=2;fontColor=#cc0000;" edge="1" parent="1" source="6" target="4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="Artist Email" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;dashed=1;strokeColor=#cc0000;strokeWidth=2;fontColor=#cc0000;" edge="1" parent="1" source="6" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="Crew SSN" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;dashed=1;strokeColor=#cc0000;strokeWidth=2;fontColor=#cc0000;" edge="1" parent="1" source="5" target="9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

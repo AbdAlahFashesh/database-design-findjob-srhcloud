@@ -1,0 +1,170 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{pdflscape}
+\usepackage{pdfpages}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{setspace}
+\usepackage{lastpage}
+
+\hypersetup{colorlinks=true,linkcolor=black,urlcolor=blue,citecolor=black}
+\setstretch{1.12}
+\setlist[itemize]{leftmargin=1.2cm,topsep=4pt,itemsep=2pt}
+\setlist[enumerate]{leftmargin=1.2cm,topsep=4pt,itemsep=3pt}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{DMFS Assignment 1}
+\rhead{ERD Report}
+\cfoot{\thepage\ of \pageref{LastPage}}
+\titleformat{\section}{\Large\bfseries}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{0.7em}{}
+
+\newcommand{\placeholder}[1]{\textcolor{gray}{\textit{#1}}}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{1.3cm}
+    {\Large SRH University -- Leipzig Campus\\[0.2cm]}
+    {\large Department of Computer Science\\[1.2cm]}
+    {\Huge\bfseries Data Management and File Structures\\[0.25cm]}
+    {\Huge\bfseries Assignment 1\\[0.4cm]}
+    {\LARGE Entity-Relationship Diagram Report\\[1.4cm]}
+
+    \begin{tabular}{>{\bfseries}p{4.4cm}p{8.4cm}}
+        Course: & Data Management and File Structures \\
+        Assignment: & Assignment 1 -- ERD Modelling \\
+        Team Members: & \placeholder{Name / Surname / Student ID} \\
+                      & \placeholder{Name / Surname / Student ID} \\
+                      & \placeholder{Name / Surname / Student ID} \\
+        Submission Date: & \placeholder{Location, Date} \\
+    \end{tabular}
+
+    \vfill
+    \textbf{Included Use Cases:} MENTOR, Survive, and FindJob\\[0.2cm]
+    \textit{This report contains the ER diagrams, assumptions, references, AI tool usage statement, and the affidavit pages.}
+\end{titlepage}
+
+\pagenumbering{roman}
+\tableofcontents
+\newpage
+\listoffigures
+\newpage
+\pagenumbering{arabic}
+
+\section{Introduction}
+This report presents Entity-Relationship Diagram (ERD) solutions for the database modelling assignment. The diagrams model the main entities, attributes, relationships, and cardinalities described in the assignment requirements. Each use case also includes a short assumptions section, because the assignment requires all assumptions to be explicitly explained.
+
+\section{Use Case 1 -- MENTOR: SRH Event Organiser}
+\subsection{ER Diagram}
+The ERD for the MENTOR event organiser system is shown in Figure~\ref{fig:case1}. It models events, staff organisers, sponsors, crew, artists, and catering services. It also represents important relationship constraints such as the main contact staff member, main sponsor, event support roles, artist performances, and supplied catering.
+
+\begin{landscape}
+\begin{figure}[p]
+    \centering
+    \includegraphics[width=0.97\linewidth,height=0.88\textheight,keepaspectratio]{images/use_case_1_mentor.png}
+    \caption{Use Case 1 ERD -- MENTOR event organiser system.}
+    \label{fig:case1}
+\end{figure}
+\end{landscape}
+
+\subsection{Assumptions}
+\begin{enumerate}
+    \item \textbf{Catering service ID:} A catering service ID was added because the requirements only mention the company name, but company names may repeat. The ID makes every catering company unique.
+    \item \textbf{Sponsor ID:} A sponsor ID was added because the requirements only give the sponsor name, and different sponsors may have similar names. The ID makes tracking each sponsor clearer.
+    \item \textbf{Artist ID:} An artist ID was added because the same artist may perform at different events, and names or contact details alone may not be enough to identify them uniquely.
+    \item \textbf{Event ID:} Each event was given a unique event ID because the requirements state that every event must be uniquely identified.
+    \item \textbf{Event time and event name:} Time and name were included to make scheduling and identification clearer. The requirement gives event date and location, and in practice an event normally also needs a time and a readable name.
+\end{enumerate}
+
+\section{Use Case 2 -- Survive Online Multiplayer Game}
+\subsection{ER Diagram}
+The ERD for the Survive game database is shown in Figure~\ref{fig:case2}. It models players, worlds, characters, enemies, collectable resources, bags, unlocked resources, and artifacts. It also includes the gameplay relationships for creating worlds, joining worlds, selecting characters, killing enemies, storing resources, unlocking resources, and determining the winner.
+
+\begin{landscape}
+\begin{figure}[p]
+    \centering
+    \includegraphics[width=0.97\linewidth,height=0.88\textheight,keepaspectratio]{images/use_case_2_survive.png}
+    \caption{Use Case 2 ERD -- Survive online multiplayer game.}
+    \label{fig:case2}
+\end{figure}
+\end{landscape}
+
+\subsection{Assumptions}
+\begin{enumerate}
+    \item \textbf{Player ID:} A player ID was added because different players may have the same name and surname. The ID uniquely identifies each player.
+    \item \textbf{Character ID:} A character ID was added because character names may repeat or change, while the database still needs a stable unique identifier.
+    \item \textbf{Bag ID:} A bag ID was added because bags are shareable and can be carried by different characters, so each bag must be tracked independently.
+    \item \textbf{Enemy, resource, artifact, and unlock IDs:} IDs were added to these entities because the system must track individual enemies, resources, artifacts, and unlocked-resource records separately.
+    \item \textbf{Winner rule:} The winner is treated as derived information. At the end of the game, the character with the bag containing the highest number of artifacts is considered the winner.
+\end{enumerate}
+
+\section{Use Case 3 -- FindJob Social Networking Site}
+\subsection{ER Diagram}
+The ERD for the FindJob social networking system is shown in Figure~\ref{fig:case3}. It models users becoming members, member profiles, content posts, groups, invitations, member connections, assessments, badges, companies, employees, job advertisements, and applications.
+
+\begin{landscape}
+\begin{figure}[p]
+    \centering
+    \includegraphics[width=0.98\linewidth,height=0.88\textheight,keepaspectratio]{images/use_case_3_findjob.png}
+    \caption{Use Case 3 ERD -- FindJob social networking site.}
+    \label{fig:case3}
+\end{figure}
+\end{landscape}
+
+\subsection{Assumptions}
+\begin{enumerate}
+    \item \textbf{User ID and member ID:} IDs were added because names and emails alone should not be used as the only database identifiers. This also separates a general user account from a FindJob member profile.
+    \item \textbf{Profile and company information:} Personal profile and company information were modelled separately because members and companies store different kinds of data.
+    \item \textbf{Connection status:} The connection relationship stores whether a request was accepted or rejected, because the requirements say the system must keep track of this result.
+    \item \textbf{Assessment attempts:} Assessment attempts are recorded so that retakes can be tracked, including the limit of three retakes within a year.
+    \item \textbf{Job application status:} Application status was included because a member's application can be submitted, saved, or incomplete.
+\end{enumerate}
+
+\section{Conclusion}
+The ERD models in this report translate the assignment requirements into structured database designs. The assumptions were kept limited and were mainly used to add unique identifiers, clarify relationship tracking, and represent rules that are necessary for database implementation.
+
+\section{References}
+\begin{thebibliography}{9}
+\bibitem{assignment}
+SRH University, Department of Computer Science. \textit{Data Management and File Structures -- Assignment 1}. Assignment brief, 2026.
+
+\bibitem{chatgpt}
+OpenAI. \textit{ChatGPT, GPT-5.5 Thinking}. Used for report structuring, LaTeX/PDF formatting, wording support for assumptions, and reference/affidavit placement. Date of use: 29 May 2026. Prompt summary: ``Create a LaTeX PDF report using the uploaded ER diagrams, add the affidavit at the end, and reference ChatGPT as a source.''
+\end{thebibliography}
+
+\newpage
+\section*{Generative AI Tool Usage Statement}
+\addcontentsline{toc}{section}{Generative AI Tool Usage Statement}
+Generative AI was used in the preparation of this report. The use was limited to arranging the report structure, formatting the LaTeX/PDF document, improving wording of assumptions, and preparing the reference entry for ChatGPT. The ER diagrams inserted in this report are the provided diagrams for the assignment.
+
+\begin{center}
+\begin{tabular}{p{10cm}p{2cm}}
+\toprule
+\textbf{AI Tool Usage Category} & \textbf{Used} \\
+\midrule
+Structuring of the text of this work & Yes \\
+Formulation/Editing of the text of this work & Yes \\
+Generation of code / LaTeX formatting & Yes \\
+Generation of visualizations & No, diagrams were provided by the student/team \\
+Literature search / Literature analysis & No \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\section*{Affidavit}
+\addcontentsline{toc}{section}{Affidavit}
+The following pages reproduce the submitted affidavit form. The team members should complete and sign the affidavit before final submission.
+\includepdf[pages=-,pagecommand={}]{Affidavit.pdf}
+
+\end{document}
